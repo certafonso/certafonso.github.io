@@ -83,6 +83,8 @@ publication_category:
     title: 'Journal Articles'    
   conferences:
     title: 'Conference Papers'
+  preprint:
+    title: 'Preprints'
   blog:
     title: 'Technical Articles & Blog Posts'
   under_review:
